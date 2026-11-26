@@ -1,0 +1,6 @@
+Model: DecisionTreeRegressor(max_depth=11)
+Train accuracy (R2): 0.483
+Test accuracy (R2): 0.436
+Test MAE: 25.19 units
+Linear Regression test R2 (baseline): 0.149
+Example (Total Price=90, Base Price=110) predicted units sold: 71.3

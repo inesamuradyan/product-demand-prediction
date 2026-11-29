@@ -1,4 +1,4 @@
-# Product Demand Prediction
+ # Product Demand Prediction
 
 ## Introduction
 When a brand runs a seasonal discount, the key question is: how many more units will it sell if the price drops? This project uses machine learning to predict `Units Sold` from a product's price, so the effect of a discount can be estimated before it is offered.
